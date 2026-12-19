@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/scan_history.csv
+models/*.joblib
+models/*metrics.json

